@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Upload a video and navigate frame-by-frame like a book. FrameToPage gives you precision control over every moment. Start exploring your content now.
+
+### How It Works
+https://example.com/how-it-works
+Learn how to upload a video to our platform and turn it into an interactive flipbook. Simple steps, powerful control. Discover the process today.
+
+### Use Cases
+https://example.com/use-cases
+Discover how creators, educators, and filmmakers use frame-level precision for video editing, YouTube uploads, and content analysis. See real applications.
+
+### Contact
+https://example.com/contact
+Ready to revolutionize your video workflow? Contact us to learn more about uploading videos and navigating content with precision. Let&#39;s connect today.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
